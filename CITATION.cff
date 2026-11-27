@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite this research note and its verification code. The README cites the original research."
+title: "How much does the 2024 IMO score comparison depend on one problem?"
+type: software
+authors:
+  - family-names: Sun
+    given-names: Yingbo
+    website: "https://github.com/orcarider7"
+repository-code: "https://github.com/orcarider7/imo-2024-score-sensitivity"
+url: "https://github.com/orcarider7/imo-2024-score-sensitivity"
