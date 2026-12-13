@@ -99,6 +99,11 @@ def main():
           sum(n for score, n in totals.items() if score >= 29),
           sum(n for score, n in totals.items() if 22 <= score <= 28))
     print("Omitted  System  Humans-above  Humans-tied  Humans-below")
+    expected = [(28, 58, 17, 534), (21, 58, 18, 533), (21, 82, 46, 481),
+                (28, 38, 29, 542), (21, 61, 17, 531), (28, 8, 8, 593),
+                (21, 163, 47, 399)]
+    if [counts(rows, i) for i in (None, *range(6))] != expected:
+        raise ValueError("Reported deletion table differs from reconstructed counts")
     for omitted in (None, *range(6)):
         label = "None" if omitted is None else f"P{omitted + 1}"
         print(label, *counts(rows, omitted))
